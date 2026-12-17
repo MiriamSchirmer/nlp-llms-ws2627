@@ -49,7 +49,7 @@ By the end of the course, students will be able to:
 <tr><td align="center">7</td><td>03 Dec</td><td><img src="https://img.shields.io/badge/Papers-DD8452?style=flat-square" alt="Papers"></td><td><a href="#session-7-3-december-paper-presentations">Paper presentations</a></td><td><a href="presentations/Presentation_Theocharis2020.pdf">Theocharis</a></td></tr>
 <tr><td></td><td colspan="4"><b>Block 3: Embeddings and Transformers</b></td></tr>
 <tr><td align="center">8</td><td>10 Dec</td><td><img src="https://img.shields.io/badge/Theory-4C72B0?style=flat-square" alt="Theory"></td><td><a href="#session-8-10-december-theory-topic-models-embeddings-and-transformers">Topic models, embeddings and transformers</a></td><td><a href="slides/Session08_TopicModels_Embeddings_BA_NLP_LLMs.pdf">Slides</a></td></tr>
-<tr><td align="center">9</td><td>17 Dec</td><td><img src="https://img.shields.io/badge/Coding-55A868?style=flat-square" alt="Coding"></td><td><a href="#session-9-17-december-coding">Word embeddings and transformer models</a></td><td></td></tr>
+<tr><td align="center">9</td><td>17 Dec</td><td><img src="https://img.shields.io/badge/Coding-55A868?style=flat-square" alt="Coding"></td><td><a href="#session-9-17-december-coding">Topic models and embeddings</a></td><td><a href="https://colab.research.google.com/github/MiriamSchirmer/nlp-llms-ws2627/blob/main/notebooks/3_Topic_Models_Embeddings.ipynb">Notebook&nbsp;(Colab)</a></td></tr>
 <tr><td align="center"></td><td>24 and 31 Dec</td><td></td><td><i>Winter break, no sessions</i></td><td></td></tr>
 <tr><td align="center">10</td><td>07 Jan</td><td><img src="https://img.shields.io/badge/Papers-DD8452?style=flat-square" alt="Papers"></td><td><a href="#session-10-7-january-paper-presentations">Paper presentations</a></td><td></td></tr>
 <tr><td></td><td colspan="4"><b>Block 4: LLMs as Research Tools</b></td></tr>
@@ -179,7 +179,7 @@ This session introduces the course.
 
 #### Session 9 (17 December). Coding
 
-**In class:** Hands-on notebook on word embeddings and transformer models.
+**In class:** Hands-on notebook on topic models (LDA and BERTopic) and sentence embeddings.
 
 *Winter break: no sessions on 24 and 31 December.*
 
